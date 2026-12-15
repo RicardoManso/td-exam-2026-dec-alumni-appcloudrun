@@ -39,7 +39,7 @@ jobs:
         gcloud run deploy python-appcloudrun \
             --image=gcr.io/imat-td-2026-202307020/api-gw:latest \
             --region="us-central1"  \
-            --platform=  \
+            --platform=Kubernetes  \
             --allow-unauthenticated \
             --port=8080 \
             --set-env-vars VERSION=2.0-ricardomanso \
