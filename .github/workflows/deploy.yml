@@ -40,7 +40,7 @@ jobs:
             --image=gcr.io/imat-td-2026-202307020/api-gw:latest \
             --region="us-central1"  \
             --platform=kubernetes  \
-            --allow-unauthenticated \
+            --connectivity=unauthenticated \
             --port=8080 \
             --set-env-vars VERSION=2.0-ricardomanso \
             --memory 256Mi
